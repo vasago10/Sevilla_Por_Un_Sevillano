@@ -1,3 +1,6 @@
 .vscode/
 .github/
 *.txt
+*.drawio
+*.pdf
+*.docx
