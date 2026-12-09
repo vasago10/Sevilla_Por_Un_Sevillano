@@ -27,7 +27,7 @@
                 <img src="andaluciaLogo.jpg" alt="andaluciatitle" class="Logo2">
             </div>
         </header>
-               <nav>
+        <nav>
             <a href="index.html" id="nav-inicio">Página principal</a>
             <a href="Monuments.html" id="nav-monumentos">Monumentos</a>
             <a href="Food.html" id="nav-comida">Comida</a>
@@ -261,6 +261,105 @@
                 </figure>
             </li>
 
+            <!-- 6. Buñuelos de Bacalao (NUEVO) -->
+            <li>
+                <figure class="monumento">
+                    <a href="#" onclick="abrirModal('foto-BunuelosBacalao'); return false;">
+                        <img src="fotos/Food/BunuelosBacalao.jpeg" alt="Buñuelos de Bacalao">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Buñuelo" target="_blank" rel="noopener noreferrer"
+                           data-es="Buñuelos de Bacalao"
+                           data-en="Codfish Fritters"
+                           data-de="Kabeljau-Krapfen"
+                           data-fr="Beignets de morue">
+                            Buñuelos de Bacalao
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: Típicos en Semana Santa y muy crujientes"
+                              data-en="Recommendation: Typical during Holy Week and very crispy"
+                              data-de="Empfehlung: Typisch in der Karwoche und sehr knusprig"
+                              data-fr="Recommandation : Typiques de la Semaine Sainte et très croustillants">
+                            Recomendación: Típicos en Semana Santa y muy crujientes
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Freidurías y bares de la ciudad"
+                              data-en="Address: Fried fish shops and bars in the city"
+                              data-de="Adresse: Fischbratereien und Bars in der Stadt"
+                              data-fr="Adresse : Friteries et bars de la ville">
+                            Dirección: Freidurías y bares de la ciudad
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
+
+            <!-- 7. Mantecados (NUEVO) -->
+            <li>
+                <figure class="monumento">
+                    <a href="#" onclick="abrirModal('foto-Mantecados'); return false;">
+                        <img src="fotos/Food/Mantecados.jpeg" alt="Mantecados">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Mantecado" target="_blank" rel="noopener noreferrer"
+                           data-es="Mantecados"
+                           data-en="Mantecados (Spanish Shortbread)"
+                           data-de="Mantecados (Spanisches Shortbread)"
+                           data-fr="Mantecados (Biscuits sablés espagnols)">
+                            Mantecados
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: Dulces típicos de Navidad, ideales con un café"
+                              data-en="Recommendation: Typical Christmas sweets, ideal with coffee"
+                              data-de="Empfehlung: Typisches Weihnachtsgebäck, ideal zum Kaffee"
+                              data-fr="Recommandation : Douceurs typiques de Noël, idéales avec un café">
+                            Recomendación: Dulces típicos de Navidad, ideales con un café
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Confiterías y pastelerías de Sevilla"
+                              data-en="Address: Confectioneries and pastry shops in Seville"
+                              data-de="Adresse: Konditoreien und Bäckereien in Sevilla"
+                              data-fr="Adresse : Confiseries et pâtisseries de Séville">
+                            Dirección: Confiterías y pastelerías de Sevilla
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
+
+            <!-- 8. Torrijas (NUEVO) -->
+            <li>
+                <figure class="monumento">
+                    <a href="#" onclick="abrirModal('foto-Torrijas'); return false;">
+                        <img src="fotos/Food/Torrijas.jpeg" alt="Torrijas">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Torrija" target="_blank" rel="noopener noreferrer"
+                           data-es="Torrijas"
+                           data-en="Torrijas (Spanish French Toast)"
+                           data-de="Torrijas (Spanischer French Toast)"
+                           data-fr="Torrijas (Pain perdu espagnol)">
+                            Torrijas
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: Postre estrella de Semana Santa, con miel y canela"
+                              data-en="Recommendation: Star dessert of Holy Week, with honey and cinnamon"
+                              data-de="Empfehlung: Star-Dessert der Karwoche, mit Honig und Zimt"
+                              data-fr="Recommandation : Dessert star de la Semaine Sainte, au miel et à la cannelle">
+                            Recomendación: Postre estrella de Semana Santa, con miel y canela
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Pastelerías y conventos de la ciudad"
+                              data-en="Address: Pastry shops and convents in the city"
+                              data-de="Adresse: Konditoreien und Klöster in der Stadt"
+                              data-fr="Adresse : Pâtisseries et couvents de la ville">
+                            Dirección: Pastelerías y conventos de la ciudad
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
+
         </ul>
 
         <!-- ========================================== -->
@@ -297,6 +396,21 @@
             <img src="fotos/Food/Paella.jpeg" alt="Paella ampliada">
         </dialog>
 
+        <dialog id="foto-BunuelosBacalao" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Food/BunuelosBacalao.jpeg" alt="Buñuelos de Bacalao ampliados">
+        </dialog>
+
+        <dialog id="foto-Mantecados" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Food/Mantecados.jpeg" alt="Mantecados ampliados">
+        </dialog>
+
+        <dialog id="foto-Torrijas" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Food/Torrijas.jpeg" alt="Torrijas ampliadas">
+        </dialog>
+
     </main>
 
     <footer>
@@ -321,6 +435,7 @@
             es: {
                 tituloWeb: "Sevilla Por Un Sevillano",
                 navInicio: "Página principal",
+                navMonumentos: "Monumentos",
                 navComida: "Comida",
                 navBebida: "Bebida",
                 navDiscotecas: "Discotecas",
@@ -336,6 +451,7 @@
             en: {
                 tituloWeb: "Seville By A Sevillian",
                 navInicio: "Home",
+                navMonumentos: "Monuments",
                 navComida: "Food",
                 navBebida: "Drink",
                 navDiscotecas: "Nightclubs",
@@ -351,6 +467,7 @@
             de: {
                 tituloWeb: "Sevilla Von Einem Sevillaner",
                 navInicio: "Startseite",
+                navMonumentos: "Sehenswürdigkeiten",
                 navComida: "Essen",
                 navBebida: "Getränke",
                 navDiscotecas: "Nachtclubs",
@@ -366,6 +483,7 @@
             fr: {
                 tituloWeb: "Séville Par Un Sévillan",
                 navInicio: "Accueil",
+                navMonumentos: "Monuments",
                 navComida: "Nourriture",
                 navBebida: "Boissons",
                 navDiscotecas: "Discothèques",
@@ -385,6 +503,7 @@
 
             document.getElementById('titulo-web').textContent = t.tituloWeb;
             document.getElementById('nav-inicio').textContent = t.navInicio;
+            document.getElementById('nav-monumentos').textContent = t.navMonumentos;
             document.getElementById('nav-comida').textContent = t.navComida;
             document.getElementById('nav-bebida').textContent = t.navBebida;
             document.getElementById('nav-discotecas').textContent = t.navDiscotecas;

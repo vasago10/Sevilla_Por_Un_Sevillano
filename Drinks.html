@@ -27,7 +27,7 @@
                 <img src="andaluciaLogo.jpg" alt="andaluciatitle" class="Logo2">
             </div>
         </header>
-               <nav>
+        <nav>
             <a href="index.html" id="nav-inicio">Página principal</a>
             <a href="Monuments.html" id="nav-monumentos">Monumentos</a>
             <a href="Food.html" id="nav-comida">Comida</a>
@@ -103,7 +103,7 @@
                         <img src="fotos/Drinks/AguaSevilla.jpeg" alt="Agua de Sevilla">
                     </a>
                     <figcaption>
-                        <a href="https://en.wikipedia.org/wiki/Agua_de_Sevilla" target="_blank" rel="noopener noreferrer"
+                        <a href="https://es.wikipedia.org/wiki/Agua_de_Sevilla" target="_blank" rel="noopener noreferrer"
                            data-es="Agua de Sevilla"
                            data-en="Agua de Sevilla"
                            data-de="Agua de Sevilla"
@@ -195,6 +195,39 @@
                 </figure>
             </li>
 
+            <!-- 5. Tinto de Verano (NUEVO) -->
+            <li>
+                <figure class="monumento">
+                    <a href="#" onclick="abrirModal('foto-TintoVerano'); return false;">
+                        <img src="fotos/Drinks/TintoVerano.jpeg" alt="Tinto de Verano">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Tinto_de_verano" target="_blank" rel="noopener noreferrer"
+                           data-es="Tinto de Verano"
+                           data-en="Tinto de Verano"
+                           data-de="Tinto de Verano"
+                           data-fr="Tinto de Verano">
+                            Tinto de Verano
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: La bebida refrescante perfecta para el calor sevillano"
+                              data-en="Recommendation: The perfect refreshing drink for the Seville heat"
+                              data-de="Empfehlung: Das perfekte Erfrischungsgetränk für die Hitze in Sevilla"
+                              data-fr="Recommandation : La boisson rafraîchissante parfaite pour la chaleur de Séville">
+                            Recomendación: La bebida refrescante perfecta para el calor sevillano
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Cualquier bar o terraza de la ciudad"
+                              data-en="Address: Any bar or terrace in the city"
+                              data-de="Adresse: Jede Bar oder Terrasse in der Stadt"
+                              data-fr="Adresse : N'importe quel bar ou terrasse de la ville">
+                            Dirección: Cualquier bar o terraza de la ciudad
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
+
         </ul>
 
         <!-- ========================================== -->
@@ -221,6 +254,11 @@
             <img src="fotos/Drinks/Rebujito.jpeg" alt="Rebujito ampliado">
         </dialog>
 
+        <dialog id="foto-TintoVerano" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Drinks/TintoVerano.jpeg" alt="Tinto de Verano ampliado">
+        </dialog>
+
     </main>
 
     <footer>
@@ -245,6 +283,7 @@
             es: {
                 tituloWeb: "Sevilla Por Un Sevillano",
                 navInicio: "Página principal",
+                navMonumentos: "Monumentos",
                 navComida: "Comida",
                 navBebida: "Bebida",
                 navDiscotecas: "Discotecas",
@@ -260,6 +299,7 @@
             en: {
                 tituloWeb: "Seville By A Sevillian",
                 navInicio: "Home",
+                navMonumentos: "Monuments",
                 navComida: "Food",
                 navBebida: "Drink",
                 navDiscotecas: "Nightclubs",
@@ -275,6 +315,7 @@
             de: {
                 tituloWeb: "Sevilla Von Einem Sevillaner",
                 navInicio: "Startseite",
+                navMonumentos: "Sehenswürdigkeiten",
                 navComida: "Essen",
                 navBebida: "Getränke",
                 navDiscotecas: "Nachtclubs",
@@ -290,6 +331,7 @@
             fr: {
                 tituloWeb: "Séville Par Un Sévillan",
                 navInicio: "Accueil",
+                navMonumentos: "Monuments",
                 navComida: "Nourriture",
                 navBebida: "Boissons",
                 navDiscotecas: "Discothèques",
@@ -309,6 +351,7 @@
 
             document.getElementById('titulo-web').textContent = t.tituloWeb;
             document.getElementById('nav-inicio').textContent = t.navInicio;
+            document.getElementById('nav-monumentos').textContent = t.navMonumentos;
             document.getElementById('nav-comida').textContent = t.navComida;
             document.getElementById('nav-bebida').textContent = t.navBebida;
             document.getElementById('nav-discotecas').textContent = t.navDiscotecas;

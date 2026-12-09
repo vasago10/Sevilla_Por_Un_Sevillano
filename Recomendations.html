@@ -28,7 +28,7 @@
             </div>
         </header>
 
-            <nav>
+        <nav>
             <a href="index.html" id="nav-inicio">Página principal</a>
             <a href="Monuments.html" id="nav-monumentos">Monumentos</a>
             <a href="Food.html" id="nav-comida">Comida</a>
@@ -36,7 +36,6 @@
             <a href="Discotecas.html" id="nav-discotecas">Discotecas</a>
             <a href="Recomendations.html" id="nav-recomendaciones">Recomendaciones</a>
 
-            <!-- SELECTOR DE IDIOMA CON BANDERAS REALES -->
             <div class="selector-idioma">
                 <span id="texto-idioma">Languages:</span>
 
@@ -194,6 +193,72 @@
                     </figcaption>
                 </figure>
             </li>
+
+            <!-- 5. Feria de Abril (NUEVO) -->
+            <li>
+                <figure class="Recomendaciones">
+                    <a href="#" onclick="abrirModal('foto-FeriaAbril'); return false;">
+                        <img src="fotos/Recomendaciones/FeriaAbril.jpeg" alt="Feria de Abril">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Feria_de_Abril" target="_blank" rel="noopener noreferrer"
+                           data-es="Feria de Abril"
+                           data-en="April Fair"
+                           data-de="Aprilmesse"
+                           data-fr="Feria d'Avril">
+                            Feria de Abril
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: Vivir la Feria de noche con un rebujito y traje de flamenca"
+                              data-en="Recommendation: Experience the Fair at night with a rebujito and flamenco dress"
+                              data-de="Empfehlung: Erleben Sie die Messe bei Nacht mit einem Rebujito und Flamencokleid"
+                              data-fr="Recommandation : Vivre la Feria de nuit avec un rebujito et une robe flamenca">
+                            Recomendación: Vivir la Feria de noche con un rebujito y traje de flamenca
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Recinto Ferial de Los Remedios (solo en abril)"
+                              data-en="Address: Los Remedios Fairground (April only)"
+                              data-de="Adresse: Messegelände Los Remedios (nur im April)"
+                              data-fr="Adresse : Parc des expositions de Los Remedios (seulement en avril)">
+                            Dirección: Recinto Ferial de Los Remedios (solo en abril)
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
+
+            <!-- 6. Semana Santa (NUEVO) -->
+            <li>
+                <figure class="Recomendaciones">
+                    <a href="#" onclick="abrirModal('foto-SemanaSanta'); return false;">
+                        <img src="fotos/Recomendaciones/SemanaSanta.jpeg" alt="Semana Santa">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Semana_Santa_en_Sevilla" target="_blank" rel="noopener noreferrer"
+                           data-es="Semana Santa"
+                           data-en="Holy Week"
+                           data-de="Karwoche"
+                           data-fr="Semaine Sainte">
+                            Semana Santa
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: Ver las procesiones desde la Campana o la Catedral"
+                              data-en="Recommendation: Watch the processions from La Campana or the Cathedral"
+                              data-de="Empfehlung: Sehen Sie die Prozessionen von La Campana oder der Kathedrale aus"
+                              data-fr="Recommandation : Voir les processions depuis La Campana ou la Cathédrale">
+                            Recomendación: Ver las procesiones desde la Campana o la Catedral
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Centro histórico de Sevilla (marzo/abril)"
+                              data-en="Address: Historic centre of Seville (March/April)"
+                              data-de="Adresse: Historisches Zentrum von Sevilla (März/April)"
+                              data-fr="Adresse : Centre historique de Séville (mars/avril)">
+                            Dirección: Centro histórico de Sevilla (marzo/abril)
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
         </ul>
 
         <!-- ========================================== -->
@@ -219,6 +284,16 @@
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Recomendaciones/Naranjos.jpeg" alt="Naranjos de Sevilla ampliados">
         </dialog>
+
+        <dialog id="foto-FeriaAbril" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Recomendaciones/FeriaAbril.jpeg" alt="Feria de Abril ampliada">
+        </dialog>
+
+        <dialog id="foto-SemanaSanta" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Recomendaciones/SemanaSanta.jpeg" alt="Semana Santa ampliada">
+        </dialog>
     </main>
 
     <footer>
@@ -241,6 +316,7 @@
             es: {
                 tituloWeb: "Sevilla Por Un Sevillano",
                 navInicio: "Página principal",
+                navMonumentos: "Monumentos",
                 navComida: "Comida",
                 navBebida: "Bebida",
                 navDiscotecas: "Discotecas",
@@ -256,6 +332,7 @@
             en: {
                 tituloWeb: "Seville By A Sevillian",
                 navInicio: "Home",
+                navMonumentos: "Monuments",
                 navComida: "Food",
                 navBebida: "Drink",
                 navDiscotecas: "Nightclubs",
@@ -271,6 +348,7 @@
             de: {
                 tituloWeb: "Sevilla Von Einem Sevillaner",
                 navInicio: "Startseite",
+                navMonumentos: "Sehenswürdigkeiten",
                 navComida: "Essen",
                 navBebida: "Getränke",
                 navDiscotecas: "Nachtclubs",
@@ -286,6 +364,7 @@
             fr: {
                 tituloWeb: "Séville Par Un Sévillan",
                 navInicio: "Accueil",
+                navMonumentos: "Monuments",
                 navComida: "Nourriture",
                 navBebida: "Boissons",
                 navDiscotecas: "Discothèques",
@@ -305,6 +384,7 @@
 
             document.getElementById('titulo-web').textContent = t.tituloWeb;
             document.getElementById('nav-inicio').textContent = t.navInicio;
+            document.getElementById('nav-monumentos').textContent = t.navMonumentos;
             document.getElementById('nav-comida').textContent = t.navComida;
             document.getElementById('nav-bebida').textContent = t.navBebida;
             document.getElementById('nav-discotecas').textContent = t.navDiscotecas;
