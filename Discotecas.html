@@ -27,7 +27,7 @@
                 <img src="andaluciaLogo.jpg" alt="andaluciatitle" class="Logo2">
             </div>
         </header>
-                <nav>
+        <nav>
             <a href="index.html" id="nav-inicio">Página principal</a>
             <a href="Monuments.html" id="nav-monumentos">Monumentos</a>
             <a href="Food.html" id="nav-comida">Comida</a>
@@ -36,22 +36,17 @@
             <a href="Flamenco.html" id="nav-flamenco">Flamenco</a>
             <a href="Recomendations.html" id="nav-recomendaciones">Recomendaciones</a>
 
-            <!-- SELECTOR DE IDIOMA CON BANDERAS REALES -->
             <div class="selector-idioma">
                 <span id="texto-idioma">Languages:</span>
-
                 <button class="bandera" onclick="cambiarIdioma('es')" title="Español">
                     <img src="https://flagcdn.com/w40/es.png" alt="ES">
                 </button>
-
                 <button class="bandera" onclick="cambiarIdioma('en')" title="English">
                     <img src="https://flagcdn.com/w40/gb.png" alt="EN">
                 </button>
-
                 <button class="bandera" onclick="cambiarIdioma('de')" title="Deutsch">
                     <img src="https://flagcdn.com/w40/de.png" alt="DE">
                 </button>
-
                 <button class="bandera" onclick="cambiarIdioma('fr')" title="Français">
                     <img src="https://flagcdn.com/w40/fr.png" alt="FR">
                 </button>
@@ -63,7 +58,6 @@
         <h1 id="titulo-principal">Discotecas de Sevilla</h1>
 
         <ul class="lista-monumentos">
-
             <!-- 1. Antique -->
             <li>
                 <figure class="monumento">
@@ -72,10 +66,7 @@
                     </a>
                     <figcaption>
                         <a href="https://antiquetheatro.com/" target="_blank" rel="noopener noreferrer"
-                           data-es="Antique Theatro"
-                           data-en="Antique Theatro"
-                           data-de="Antique Theatro"
-                           data-fr="Antique Theatro">
+                           data-es="Antique Theatro" data-en="Antique Theatro" data-de="Antique Theatro" data-fr="Antique Theatro">
                             Antique Theatro
                         </a>
                         <br>
@@ -105,10 +96,7 @@
                     </a>
                     <figcaption>
                         <a href="https://occosevilla.es/" target="_blank" rel="noopener noreferrer"
-                           data-es="Occo"
-                           data-en="Occo"
-                           data-de="Occo"
-                           data-fr="Occo">
+                           data-es="Occo" data-en="Occo" data-de="Occo" data-fr="Occo">
                             Occo
                         </a>
                         <br>
@@ -138,10 +126,7 @@
                     </a>
                     <figcaption>
                         <a href="https://uthopiasevilla.es/" target="_blank" rel="noopener noreferrer"
-                           data-es="Uthopia"
-                           data-en="Uthopia"
-                           data-de="Uthopia"
-                           data-fr="Uthopia">
+                           data-es="Uthopia" data-en="Uthopia" data-de="Uthopia" data-fr="Uthopia">
                             Uthopia
                         </a>
                         <br>
@@ -162,28 +147,20 @@
                     </figcaption>
                 </figure>
             </li>
-
         </ul>
-
-        <!-- ========================================== -->
-        <!-- VENTANAS MODALES (FOTOS AMPLIADAS)         -->
-        <!-- ========================================== -->
 
         <dialog id="foto-Antique" class="modal-foto">
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Discotecas/Antique.jpeg" alt="Antique Theatro ampliado">
         </dialog>
-
         <dialog id="foto-Occo" class="modal-foto">
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Discotecas/Occo.jpeg" alt="Occo ampliado">
         </dialog>
-
         <dialog id="foto-Uthopia" class="modal-foto">
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Discotecas/Uthopia.jpeg" alt="Uthopia ampliado">
         </dialog>
-
     </main>
 
     <footer>
@@ -196,21 +173,21 @@
         </div>
     </footer>
 
-    <!-- SCRIPT PARA ABRIR LAS FOTOS Y TRADUCIR -->
     <script>
         function abrirModal(id) {
             const dlg = document.getElementById(id);
             if (dlg) dlg.showModal();
         }
 
-        // --- SISTEMA DE TRADUCCIÓN ---
         const traducciones = {
             es: {
                 tituloWeb: "Sevilla Por Un Sevillano",
                 navInicio: "Página principal",
+                navMonumentos: "Monumentos",
                 navComida: "Comida",
                 navBebida: "Bebida",
                 navDiscotecas: "Discotecas",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Recomendaciones",
                 tituloPrincipal: "Discotecas de Sevilla",
                 textoIdioma: "Elige tu idioma:",
@@ -223,9 +200,11 @@
             en: {
                 tituloWeb: "Seville By A Sevillian",
                 navInicio: "Home",
+                navMonumentos: "Monuments",
                 navComida: "Food",
                 navBebida: "Drink",
                 navDiscotecas: "Nightclubs",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Recommendations",
                 tituloPrincipal: "Nightclubs in Seville",
                 textoIdioma: "Choose your language:",
@@ -238,9 +217,11 @@
             de: {
                 tituloWeb: "Sevilla Von Einem Sevillaner",
                 navInicio: "Startseite",
+                navMonumentos: "Sehenswürdigkeiten",
                 navComida: "Essen",
                 navBebida: "Getränke",
                 navDiscotecas: "Nachtclubs",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Empfehlungen",
                 tituloPrincipal: "Nachtclubs in Sevilla",
                 textoIdioma: "Wählen Sie Ihre Sprache:",
@@ -253,9 +234,11 @@
             fr: {
                 tituloWeb: "Séville Par Un Sévillan",
                 navInicio: "Accueil",
+                navMonumentos: "Monuments",
                 navComida: "Nourriture",
                 navBebida: "Boissons",
                 navDiscotecas: "Discothèques",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Recommandations",
                 tituloPrincipal: "Discothèques à Séville",
                 textoIdioma: "Choisissez votre langue :",
@@ -269,35 +252,32 @@
 
         function cambiarIdioma(idioma) {
             const t = traducciones[idioma];
-
             document.getElementById('titulo-web').textContent = t.tituloWeb;
             document.getElementById('nav-inicio').textContent = t.navInicio;
+            document.getElementById('nav-monumentos').textContent = t.navMonumentos;
             document.getElementById('nav-comida').textContent = t.navComida;
             document.getElementById('nav-bebida').textContent = t.navBebida;
             document.getElementById('nav-discotecas').textContent = t.navDiscotecas;
+            document.getElementById('nav-flamenco').textContent = t.navFlamenco;
             document.getElementById('nav-recomendaciones').textContent = t.navRecomendaciones;
             document.getElementById('titulo-principal').textContent = t.tituloPrincipal;
             document.getElementById('texto-idioma').textContent = t.textoIdioma;
-
             document.getElementById('footer-importante').textContent = t.footerImportante;
             document.getElementById('footer-p1').textContent = t.footerP1;
             document.getElementById('footer-p2').textContent = t.footerP2;
             document.getElementById('footer-p3').textContent = t.footerP3;
             document.getElementById('footer-p4').textContent = t.footerP4;
-
             document.querySelectorAll('[data-es]').forEach(el => {
                 const texto = el.getAttribute('data-' + idioma);
                 if (texto) el.textContent = texto;
             });
         }
 
-        // Cerrar modal al hacer clic fuera de la imagen
         document.querySelectorAll('dialog.modal-foto').forEach(dlg => {
             dlg.addEventListener('click', e => {
                 if (e.target === dlg) dlg.close();
             });
         });
     </script>
-
 </body>
 </html>

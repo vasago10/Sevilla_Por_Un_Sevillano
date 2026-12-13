@@ -36,22 +36,17 @@
             <a href="Flamenco.html" id="nav-flamenco">Flamenco</a>
             <a href="Recomendations.html" id="nav-recomendaciones">Recomendaciones</a>
 
-            <!-- SELECTOR DE IDIOMA CON BANDERAS REALES -->
             <div class="selector-idioma">
                 <span id="texto-idioma">Languages:</span>
-
                 <button class="bandera" onclick="cambiarIdioma('es')" title="Español">
                     <img src="https://flagcdn.com/w40/es.png" alt="ES">
                 </button>
-
                 <button class="bandera" onclick="cambiarIdioma('en')" title="English">
                     <img src="https://flagcdn.com/w40/gb.png" alt="EN">
                 </button>
-
                 <button class="bandera" onclick="cambiarIdioma('de')" title="Deutsch">
                     <img src="https://flagcdn.com/w40/de.png" alt="DE">
                 </button>
-
                 <button class="bandera" onclick="cambiarIdioma('fr')" title="Français">
                     <img src="https://flagcdn.com/w40/fr.png" alt="FR">
                 </button>
@@ -71,7 +66,7 @@
                         <img src="fotos/Flamenco/tablao_las_setas.jpeg" alt="Tablao Las Setas">
                     </a>
                     <figcaption>
-                        <a href="https://tablaoflamencolassetas.com" target="_blank" rel="noopener noreferrer"
+                        <a href="https://es.wikipedia.org/wiki/Flamenco" target="_blank" rel="noopener noreferrer"
                            data-es="Tablao Las Setas"
                            data-en="Las Setas Flamenco Tablao"
                            data-de="Flamenco-Tablao Las Setas"
@@ -104,7 +99,7 @@
                         <img src="fotos/Flamenco/tablao_los_gallos.jpeg" alt="Tablao Los Gallos">
                     </a>
                     <figcaption>
-                        <a href="https://www.tablaolosgallos.com" target="_blank" rel="noopener noreferrer"
+                        <a href="https://es.wikipedia.org/wiki/Flamenco" target="_blank" rel="noopener noreferrer"
                            data-es="Tablao Los Gallos"
                            data-en="Los Gallos Flamenco Tablao"
                            data-de="Flamenco-Tablao Los Gallos"
@@ -132,10 +127,6 @@
 
         </ul>
 
-        <!-- ========================================== -->
-        <!-- VENTANAS MODALES (FOTOS AMPLIADAS)         -->
-        <!-- ========================================== -->
-
         <dialog id="foto-TablaoLasSetas" class="modal-foto">
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Flamenco/tablao_las_setas.jpeg" alt="Tablao Las Setas ampliado">
@@ -158,14 +149,12 @@
         </div>
     </footer>
 
-    <!-- SCRIPT PARA ABRIR LAS FOTOS Y TRADUCIR -->
     <script>
         function abrirModal(id) {
             const dlg = document.getElementById(id);
             if (dlg) dlg.showModal();
         }
 
-        // --- SISTEMA DE TRADUCCIÓN ---
         const traducciones = {
             es: {
                 tituloWeb: "Sevilla Por Un Sevillano",
@@ -239,7 +228,6 @@
 
         function cambiarIdioma(idioma) {
             const t = traducciones[idioma];
-
             document.getElementById('titulo-web').textContent = t.tituloWeb;
             document.getElementById('nav-inicio').textContent = t.navInicio;
             document.getElementById('nav-monumentos').textContent = t.navMonumentos;
@@ -250,20 +238,17 @@
             document.getElementById('nav-recomendaciones').textContent = t.navRecomendaciones;
             document.getElementById('titulo-principal').textContent = t.tituloPrincipal;
             document.getElementById('texto-idioma').textContent = t.textoIdioma;
-
             document.getElementById('footer-importante').textContent = t.footerImportante;
             document.getElementById('footer-p1').textContent = t.footerP1;
             document.getElementById('footer-p2').textContent = t.footerP2;
             document.getElementById('footer-p3').textContent = t.footerP3;
             document.getElementById('footer-p4').textContent = t.footerP4;
-
             document.querySelectorAll('[data-es]').forEach(el => {
                 const texto = el.getAttribute('data-' + idioma);
                 if (texto) el.textContent = texto;
             });
         }
 
-        // Cerrar modal al hacer clic fuera de la imagen
         document.querySelectorAll('dialog.modal-foto').forEach(dlg => {
             dlg.addEventListener('click', e => {
                 if (e.target === dlg) dlg.close();
