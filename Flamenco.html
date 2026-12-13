@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sevilla por un Sevillano--Flamenco</title>
+    <link rel="stylesheet" href="estilos.css">
+    <style>
+        .direccion {
+            display: block;
+            font-size: 0.85em;
+            color: #555;
+            margin-top: 4px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="BanderaSevilla">
+                <img src="andaluciaLogo.jpg" alt="andaluciatitle" class="Logo">
+                <div class="title-container">
+                    <h1 class="neon" id="titulo-web">Sevilla Por Un Sevillano</h1>
+                </div>
+                <img src="andaluciaLogo.jpg" alt="andaluciatitle" class="Logo2">
+            </div>
+        </header>
+        <nav>
+            <a href="index.html" id="nav-inicio">Página principal</a>
+            <a href="Monuments.html" id="nav-monumentos">Monumentos</a>
+            <a href="Food.html" id="nav-comida">Comida</a>
+            <a href="Drinks.html" id="nav-bebida">Bebida</a>
+            <a href="Discotecas.html" id="nav-discotecas">Discotecas</a>
+            <a href="Flamenco.html" id="nav-flamenco">Flamenco</a>
+            <a href="Recomendations.html" id="nav-recomendaciones">Recomendaciones</a>
+
+            <!-- SELECTOR DE IDIOMA CON BANDERAS REALES -->
+            <div class="selector-idioma">
+                <span id="texto-idioma">Languages:</span>
+
+                <button class="bandera" onclick="cambiarIdioma('es')" title="Español">
+                    <img src="https://flagcdn.com/w40/es.png" alt="ES">
+                </button>
+
+                <button class="bandera" onclick="cambiarIdioma('en')" title="English">
+                    <img src="https://flagcdn.com/w40/gb.png" alt="EN">
+                </button>
+
+                <button class="bandera" onclick="cambiarIdioma('de')" title="Deutsch">
+                    <img src="https://flagcdn.com/w40/de.png" alt="DE">
+                </button>
+
+                <button class="bandera" onclick="cambiarIdioma('fr')" title="Français">
+                    <img src="https://flagcdn.com/w40/fr.png" alt="FR">
+                </button>
+            </div>
+        </nav>
+    </div>
+
+    <main>
+        <h1 id="titulo-principal">Tablaos Flamencos en Sevilla</h1>
+
+        <ul class="lista-monumentos">
+
+            <!-- 1. Tablao Las Setas -->
+            <li>
+                <figure class="monumento">
+                    <a href="#" onclick="abrirModal('foto-TablaoLasSetas'); return false;">
+                        <img src="fotos/Flamenco/tablao_las_setas.jpeg" alt="Tablao Las Setas">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Flamenco" target="_blank" rel="noopener noreferrer"
+                           data-es="Tablao Las Setas"
+                           data-en="Las Setas Flamenco Tablao"
+                           data-de="Flamenco-Tablao Las Setas"
+                           data-fr="Tablao Flamenco Las Setas">
+                            Tablao Las Setas
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: Espectáculo de flamenco de alta calidad en un entorno moderno bajo las Setas"
+                              data-en="Recommendation: High-quality flamenco show in a modern setting under the Mushrooms"
+                              data-de="Empfehlung: Hochwertige Flamenco-Show in moderner Umgebung unter den Pilzen"
+                              data-fr="Recommandation : Spectacle de flamenco de haute qualité dans un cadre moderne sous les Champignons">
+                            Recomendación: Espectáculo de flamenco de alta calidad en un entorno moderno bajo las Setas
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Plaza de la Encarnación, s/n (Bajo las Setas)"
+                              data-en="Address: Plaza de la Encarnación, s/n (Under Las Setas)"
+                              data-de="Adresse: Plaza de la Encarnación, s/n (Unter den Pilzen)"
+                              data-fr="Adresse : Plaza de la Encarnación, s/n (Sous les Champignons)">
+                            Dirección: Plaza de la Encarnación, s/n (Bajo las Setas)
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
+
+            <!-- 2. Tablao Los Gallos -->
+            <li>
+                <figure class="monumento">
+                    <a href="#" onclick="abrirModal('foto-TablaoLosGallos'); return false;">
+                        <img src="fotos/Flamenco/tablao_los_gallos.jpeg" alt="Tablao Los Gallos">
+                    </a>
+                    <figcaption>
+                        <a href="https://es.wikipedia.org/wiki/Flamenco" target="_blank" rel="noopener noreferrer"
+                           data-es="Tablao Los Gallos"
+                           data-en="Los Gallos Flamenco Tablao"
+                           data-de="Flamenco-Tablao Los Gallos"
+                           data-fr="Tablao Flamenco Los Gallos">
+                            Tablao Los Gallos
+                        </a>
+                        <br>
+                        <span class="recomendacion"
+                              data-es="Recomendación: Un clásico histórico en el corazón de Santa Cruz, puro arte flamenco"
+                              data-en="Recommendation: A historic classic in the heart of Santa Cruz, pure flamenco art"
+                              data-de="Empfehlung: Ein historischer Klassiker im Herzen von Santa Cruz, pure Flamenco-Kunst"
+                              data-fr="Recommandation : Un classique historique au cœur de Santa Cruz, pur art flamenco">
+                            Recomendación: Un clásico histórico en el corazón de Santa Cruz, puro arte flamenco
+                        </span>
+                        <span class="direccion"
+                              data-es="Dirección: Pl. de Santa Cruz, 11"
+                              data-en="Address: Pl. de Santa Cruz, 11"
+                              data-de="Adresse: Pl. de Santa Cruz, 11"
+                              data-fr="Adresse : Pl. de Santa Cruz, 11">
+                            Dirección: Pl. de Santa Cruz, 11
+                        </span>
+                    </figcaption>
+                </figure>
+            </li>
+
+        </ul>
+
+        <!-- ========================================== -->
+        <!-- VENTANAS MODALES (FOTOS AMPLIADAS)         -->
+        <!-- ========================================== -->
+
+        <dialog id="foto-TablaoLasSetas" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Flamenco/tablao_las_setas.jpeg" alt="Tablao Las Setas ampliado">
+        </dialog>
+
+        <dialog id="foto-TablaoLosGallos" class="modal-foto">
+            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
+            <img src="fotos/Flamenco/tablao_los_gallos.jpeg" alt="Tablao Los Gallos ampliado">
+        </dialog>
+
+    </main>
+
+    <footer>
+        <div class="PiePagina">
+            <h1 id="footer-importante">Importante</h1>
+            <p id="footer-p1">Esta pagina esta diseñada exclusivamente para ayudar y mostrar sevilla vista desde el punto de vista de un sevillano</p>
+            <p id="footer-p2">Es mi humilde opinion como sevillano con la cual no pretendo de ninguna forma ofender a nadie</p>
+            <p id="footer-p3">Si le ha gustado el contenido de esta pagina puede dejar una propina al conductor mediante la app de uber</p>
+            <p id="footer-p4">Se recuerda que las propinas son VOLUNTARIAS en España</p>
+        </div>
+    </footer>
+
+    <!-- SCRIPT PARA ABRIR LAS FOTOS Y TRADUCIR -->
+    <script>
+        function abrirModal(id) {
+            const dlg = document.getElementById(id);
+            if (dlg) dlg.showModal();
+        }
+
+        // --- SISTEMA DE TRADUCCIÓN ---
+        const traducciones = {
+            es: {
+                tituloWeb: "Sevilla Por Un Sevillano",
+                navInicio: "Página principal",
+                navMonumentos: "Monumentos",
+                navComida: "Comida",
+                navBebida: "Bebida",
+                navDiscotecas: "Discotecas",
+                navFlamenco: "Flamenco",
+                navRecomendaciones: "Recomendaciones",
+                tituloPrincipal: "Tablaos Flamencos en Sevilla",
+                textoIdioma: "Elige tu idioma:",
+                footerImportante: "Importante",
+                footerP1: "Esta pagina esta diseñada exclusivamente para ayudar y mostrar sevilla vista desde el punto de vista de un sevillano",
+                footerP2: "Es mi humilde opinion como sevillano con la cual no pretendo de ninguna forma ofender a nadie",
+                footerP3: "Si le ha gustado el contenido de esta pagina puede dejar una propina al conductor mediante la app de uber",
+                footerP4: "Se recuerda que las propinas son VOLUNTARIAS en España"
+            },
+            en: {
+                tituloWeb: "Seville By A Sevillian",
+                navInicio: "Home",
+                navMonumentos: "Monuments",
+                navComida: "Food",
+                navBebida: "Drink",
+                navDiscotecas: "Nightclubs",
+                navFlamenco: "Flamenco",
+                navRecomendaciones: "Recommendations",
+                tituloPrincipal: "Flamenco Tablaos in Seville",
+                textoIdioma: "Choose your language:",
+                footerImportante: "Important",
+                footerP1: "This page is designed exclusively to help and show Seville from the point of view of a Sevillian",
+                footerP2: "It is my humble opinion as a Sevillian and I do not intend to offend anyone in any way",
+                footerP3: "If you liked the content of this page you can leave a tip for the driver through the uber app",
+                footerP4: "Please remember that tips are VOLUNTARY in Spain"
+            },
+            de: {
+                tituloWeb: "Sevilla Von Einem Sevillaner",
+                navInicio: "Startseite",
+                navMonumentos: "Sehenswürdigkeiten",
+                navComida: "Essen",
+                navBebida: "Getränke",
+                navDiscotecas: "Nachtclubs",
+                navFlamenco: "Flamenco",
+                navRecomendaciones: "Empfehlungen",
+                tituloPrincipal: "Flamenco-Tablaos in Sevilla",
+                textoIdioma: "Wählen Sie Ihre Sprache:",
+                footerImportante: "Wichtig",
+                footerP1: "Diese Seite soll ausschließlich helfen und Sevilla aus der Sicht eines Sevillaners zeigen",
+                footerP2: "Es ist meine bescheidene Meinung als Sevillaner und ich möchte niemanden beleidigen",
+                footerP3: "Wenn Ihnen der Inhalt dieser Seite gefallen hat, können Sie dem Fahrer über die Uber-App ein Trinkgeld hinterlassen",
+                footerP4: "Bitte denken Sie daran, dass Trinkgelder in Spanien FREIWILLIG sind"
+            },
+            fr: {
+                tituloWeb: "Séville Par Un Sévillan",
+                navInicio: "Accueil",
+                navMonumentos: "Monuments",
+                navComida: "Nourriture",
+                navBebida: "Boissons",
+                navDiscotecas: "Discothèques",
+                navFlamenco: "Flamenco",
+                navRecomendaciones: "Recommandations",
+                tituloPrincipal: "Tablaos Flamencos à Séville",
+                textoIdioma: "Choisissez votre langue :",
+                footerImportante: "Important",
+                footerP1: "Cette page est conçue exclusivement pour aider et montrer Séville du point de vue d'un Sévillan",
+                footerP2: "C'est mon humble opinion de Sévillan et je ne cherche en aucun cas à offenser qui que ce soit",
+                footerP3: "Si vous avez aimé le contenu de cette page, vous pouvez laisser un pourboire au chauffeur via l'application Uber",
+                footerP4: "Rappel : les pourboires sont VOLONTAIRES en Espagne"
+            }
+        };
+
+        function cambiarIdioma(idioma) {
+            const t = traducciones[idioma];
+
+            document.getElementById('titulo-web').textContent = t.tituloWeb;
+            document.getElementById('nav-inicio').textContent = t.navInicio;
+            document.getElementById('nav-monumentos').textContent = t.navMonumentos;
+            document.getElementById('nav-comida').textContent = t.navComida;
+            document.getElementById('nav-bebida').textContent = t.navBebida;
+            document.getElementById('nav-discotecas').textContent = t.navDiscotecas;
+            document.getElementById('nav-flamenco').textContent = t.navFlamenco;
+            document.getElementById('nav-recomendaciones').textContent = t.navRecomendaciones;
+            document.getElementById('titulo-principal').textContent = t.tituloPrincipal;
+            document.getElementById('texto-idioma').textContent = t.textoIdioma;
+
+            document.getElementById('footer-importante').textContent = t.footerImportante;
+            document.getElementById('footer-p1').textContent = t.footerP1;
+            document.getElementById('footer-p2').textContent = t.footerP2;
+            document.getElementById('footer-p3').textContent = t.footerP3;
+            document.getElementById('footer-p4').textContent = t.footerP4;
+
+            document.querySelectorAll('[data-es]').forEach(el => {
+                const texto = el.getAttribute('data-' + idioma);
+                if (texto) el.textContent = texto;
+            });
+        }
+
+        // Cerrar modal al hacer clic fuera de la imagen
+        document.querySelectorAll('dialog.modal-foto').forEach(dlg => {
+            dlg.addEventListener('click', e => {
+                if (e.target === dlg) dlg.close();
+            });
+        });
+    </script>
+
+</body>
+</html>
