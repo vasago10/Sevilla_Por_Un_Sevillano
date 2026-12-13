@@ -359,9 +359,11 @@
             es: {
                 tituloWeb: "Sevilla Por Un Sevillano",
                 navInicio: "Página principal",
+                navMonumentos: "Monumentos",
                 navComida: "Comida",
                 navBebida: "Bebida",
                 navDiscotecas: "Discotecas",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Recomendaciones",
                 tituloPrincipal: "Principales Sitios de Interés de Sevilla",
                 textoIdioma: "Elige tu idioma:",
@@ -374,9 +376,11 @@
             en: {
                 tituloWeb: "Seville By A Sevillian",
                 navInicio: "Home",
+                navMonumentos: "Monuments",
                 navComida: "Food",
                 navBebida: "Drink",
                 navDiscotecas: "Nightclubs",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Recommendations",
                 tituloPrincipal: "Main Places of Interest in Seville",
                 textoIdioma: "Choose your language:",
@@ -389,9 +393,11 @@
             de: {
                 tituloWeb: "Sevilla Von Einem Sevillaner",
                 navInicio: "Startseite",
+                navMonumentos: "Sehenswürdigkeiten",
                 navComida: "Essen",
                 navBebida: "Getränke",
                 navDiscotecas: "Nachtclubs",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Empfehlungen",
                 tituloPrincipal: "Hauptsehenswürdigkeiten von Sevilla",
                 textoIdioma: "Wählen Sie Ihre Sprache:",
@@ -404,9 +410,11 @@
             fr: {
                 tituloWeb: "Séville Par Un Sévillan",
                 navInicio: "Accueil",
+                navMonumentos: "Monuments",
                 navComida: "Nourriture",
                 navBebida: "Boissons",
                 navDiscotecas: "Discothèques",
+                navFlamenco: "Flamenco",
                 navRecomendaciones: "Recommandations",
                 tituloPrincipal: "Principaux lieux d'intérêt de Séville",
                 textoIdioma: "Choisissez votre langue :",
@@ -424,9 +432,11 @@
             // Traducir textos fijos por ID
             document.getElementById('titulo-web').textContent = t.tituloWeb;
             document.getElementById('nav-inicio').textContent = t.navInicio;
+            document.getElementById('nav-monumentos').textContent = t.navMonumentos;
             document.getElementById('nav-comida').textContent = t.navComida;
             document.getElementById('nav-bebida').textContent = t.navBebida;
             document.getElementById('nav-discotecas').textContent = t.navDiscotecas;
+            document.getElementById('nav-flamenco').textContent = t.navFlamenco;
             document.getElementById('nav-recomendaciones').textContent = t.navRecomendaciones;
             document.getElementById('titulo-principal').textContent = t.tituloPrincipal;
             document.getElementById('texto-idioma').textContent = t.textoIdioma;
@@ -445,6 +455,13 @@
                 }
             });
         }
+
+        // --- CERRAR MODAL AL HACER CLIC FUERA DE LA FOTO ---
+        document.querySelectorAll('dialog.modal-foto').forEach(dlg => {
+            dlg.addEventListener('click', e => {
+                if (e.target === dlg) dlg.close();
+            });
+        });
     </script>
 
 </body>
