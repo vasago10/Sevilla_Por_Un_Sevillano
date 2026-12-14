@@ -5,21 +5,11 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sevilla por un Sevillano--Monuments</title>
     <link rel="stylesheet" href="estilos.css">
-    <style>
-        .direccion {
-            display: block;
-            font-size: 0.85em;
-            color: #555;
-            margin-top: 4px;
-            font-style: italic;
-        }
-    </style>
 </head>
 <body>
-    
-    <div class="container ">
+    <div class="container">
         <header>
-            <div class ="BanderaSevilla">
+            <div class="BanderaSevilla">
                 <img src="andaluciaLogo.jpg" alt="andaluciatitle" class="Logo">
                 <div class="title-container">
                     <h1 class="neon" id="titulo-web">Sevilla Por Un Sevillano</h1>
@@ -27,7 +17,7 @@
                 <img src="andaluciaLogo.jpg" class="Logo2">
             </div>
         </header>
-            <nav>
+        <nav>
             <a href="index.html" id="nav-inicio">Página principal</a>
             <a href="Monuments.html" id="nav-monumentos">Monumentos</a>
             <a href="Food.html" id="nav-comida">Comida</a>
@@ -35,35 +25,21 @@
             <a href="Discotecas.html" id="nav-discotecas">Discotecas</a>
             <a href="Flamenco.html" id="nav-flamenco">Flamenco</a>
             <a href="Recomendations.html" id="nav-recomendaciones">Recomendaciones</a>
-
-            <!-- SELECTOR DE IDIOMA CON BANDERAS REALES -->
             <div class="selector-idioma">
                 <span id="texto-idioma">Languages:</span>
-
-                <button class="bandera" onclick="cambiarIdioma('es')" title="Español">
-                    <img src="https://flagcdn.com/w40/es.png" alt="ES">
-                </button>
-
-                <button class="bandera" onclick="cambiarIdioma('en')" title="English">
-                    <img src="https://flagcdn.com/w40/gb.png" alt="EN">
-                </button>
-
-                <button class="bandera" onclick="cambiarIdioma('de')" title="Deutsch">
-                    <img src="https://flagcdn.com/w40/de.png" alt="DE">
-                </button>
-
-                <button class="bandera" onclick="cambiarIdioma('fr')" title="Français">
-                    <img src="https://flagcdn.com/w40/fr.png" alt="FR">
-                </button>
+                <button type="button" class="bandera" onclick="cambiarIdioma('es')" title="Español"><img src="https://flagcdn.com/w40/es.png" alt="ES"></button>
+                <button type="button" class="bandera" onclick="cambiarIdioma('en')" title="English"><img src="https://flagcdn.com/w40/gb.png" alt="EN"></button>
+                <button type="button" class="bandera" onclick="cambiarIdioma('de')" title="Deutsch"><img src="https://flagcdn.com/w40/de.png" alt="DE"></button>
+                <button type="button" class="bandera" onclick="cambiarIdioma('fr')" title="Français"><img src="https://flagcdn.com/w40/fr.png" alt="FR"></button>
             </div>
         </nav>
     </div>
 
     <main>
         <h1 id="titulo-principal">Principales Sitios de Interés de Sevilla</h1>
-        
+
         <ul class="lista-monumentos">
-            
+
             <!-- 1. Casa de Pilatos -->
             <li>
                 <figure class="monumento">
@@ -138,8 +114,8 @@
                     </figcaption>
                 </figure>
             </li>
-            
-            <!-- 7. Patio de los Naranjos -->
+
+            <!-- 6. Patio de los Naranjos -->
             <li>
                 <figure class="monumento">
                     <a href="#" onclick="abrirModal('foto-EntradaPatioNaranjos'); return false;">
@@ -154,7 +130,7 @@
                 </figure>
             </li>
 
-            <!-- 8. Plaza de España -->
+            <!-- 7. Plaza de España -->
             <li>
                 <figure class="monumento">
                     <a href="#" onclick="abrirModal('foto-PlazaEspaña'); return false;">
@@ -169,7 +145,7 @@
                 </figure>
             </li>
 
-            <!-- 9. Plaza de Toros -->
+            <!-- 8. Plaza de Toros -->
             <li>
                 <figure class="monumento">
                     <a href="#" onclick="abrirModal('foto-PlazaToros'); return false;">
@@ -184,7 +160,7 @@
                 </figure>
             </li>
 
-            <!-- 10. Plaza del Cabildo -->
+            <!-- 9. Plaza del Cabildo -->
             <li>
                 <figure class="monumento">
                     <a href="#" onclick="abrirModal('foto-PlazaCabildo'); return false;">
@@ -198,9 +174,8 @@
                     </figcaption>
                 </figure>
             </li>
-        
 
-            <!-- 11. Puerta de León -->
+            <!-- 10. Puerta de León -->
             <li>
                 <figure class="monumento">
                     <a href="#" onclick="abrirModal('foto-PuertaLeon'); return false;">
@@ -215,7 +190,7 @@
                 </figure>
             </li>
 
-            <!-- 13. Triana -->
+            <!-- 11. Triana -->
             <li>
                 <figure class="monumento">
                     <a href="#" onclick="abrirModal('foto-Triana'); return false;">
@@ -230,7 +205,7 @@
                 </figure>
             </li>
 
-            <!-- 14. Mercado de Triana (NUEVO) -->
+            <!-- 12. Mercado de Triana -->
             <li>
                 <figure class="monumento">
                     <a href="#" onclick="abrirModal('foto-MercadoTriana'); return false;">
@@ -265,10 +240,7 @@
 
         </ul>
 
-        <!-- ========================================== -->
-        <!-- VENTANAS MODALES (FOTOS AMPLIADAS)         -->
-        <!-- ========================================== -->
-        
+        <!-- VENTANAS MODALES -->
         <dialog id="foto-casa_pilatos" class="modal-foto">
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Monumentos/casa_pilatos.jpg" alt="Casa de Pilatos ampliada">
@@ -294,11 +266,6 @@
             <img src="fotos/Monumentos/TorreOro.jpg" alt="La Torre del Oro ampliada">
         </dialog>
 
-        <dialog id="foto-MarinaEstelaSouvenirs" class="modal-foto">
-            <button class="cerrar" onclick="this.parentElement.close()">✖</button>
-            <img src="fotos/Monumentos/MarinaEstelaSouvenirs.jpeg" alt="Marina Estela Souvenirs ampliada">
-        </dialog>
-
         <dialog id="foto-EntradaPatioNaranjos" class="modal-foto">
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Monumentos/EntradaPatioNaranjos.jpeg" alt="Patio de los Naranjos ampliado">
@@ -319,7 +286,6 @@
             <img src="fotos/Monumentos/PlazaCabildo.png" alt="Plaza del Cabildo ampliada">
         </dialog>
 
-
         <dialog id="foto-PuertaLeon" class="modal-foto">
             <button class="cerrar" onclick="this.parentElement.close()">✖</button>
             <img src="fotos/Monumentos/PuertaLeon.jpeg" alt="Puerta de León ampliada">
@@ -335,27 +301,24 @@
             <img src="fotos/Monumentos/MercadoTriana.jpeg" alt="Mercado de Triana ampliado">
         </dialog>
 
-
     </main>
 
     <footer>
         <div class="PiePagina">
-            <br><h1 id="footer-importante">Importante</h1>
-            
-            <p id="footer-p1">Esta pagina esta diseñada exclusivamente para ayudar y mostrar sevilla vista desde el punto de vista de un sevillano</p>
-            <p id="footer-p2">Es mi humilde opinion como sevillano con la cual no pretendo de ninguna forma ofender a nadie </p>
-            <p id="footer-p3">Si le ha gustado el contenido de esta pagina puede dejar una propina al conductor mediante la app de uber</p>
-            <p id="footer-p4">Se recuerda que las propinas son VOLUNTARIAS en España</p>
+            <h1 id="footer-importante">Aviso importante</h1>
+            <p id="footer-p1">Esta guía ha sido creada de forma desinteresada con el único objetivo de compartir Sevilla desde la mirada de un sevillano y hacer más fácil y agradable la visita tanto a quienes nos visitan de fuera como a los propios vecinos de la ciudad.</p>
+            <p id="footer-p2">Todo el contenido refleja mi opinión personal y está elaborado con el máximo respeto, sin ánimo alguno de ofender a nadie.</p>
+            <p id="footer-p3">Si esta guía te ha resultado útil y deseas apoyar su mantenimiento, puedes dejar una propina de forma totalmente <strong>VOLUNTARIA</strong> al conductor a través de la aplicación de Uber.</p>
+            <p id="footer-p5">Muchas gracias y ¡que disfrutes mucho de la guía y de Sevilla!</p>
         </div>
     </footer>
 
-    <!-- SCRIPT PARA ABRIR LAS FOTOS Y TRADUCIR -->
     <script>
         function abrirModal(id) {
-            document.getElementById(id).showModal();
+            const dlg = document.getElementById(id);
+            if (dlg) dlg.showModal();
         }
 
-        // --- SISTEMA DE TRADUCCIÓN ---
         const traducciones = {
             es: {
                 tituloWeb: "Sevilla Por Un Sevillano",
@@ -368,11 +331,11 @@
                 navRecomendaciones: "Recomendaciones",
                 tituloPrincipal: "Principales Sitios de Interés de Sevilla",
                 textoIdioma: "Elige tu idioma:",
-                footerImportante: "Importante",
-                footerP1: "Esta pagina esta diseñada exclusivamente para ayudar y mostrar sevilla vista desde el punto de vista de un sevillano",
-                footerP2: "Es mi humilde opinion como sevillano con la cual no pretendo de ninguna forma ofender a nadie",
-                footerP3: "Si le ha gustado el contenido de esta pagina puede dejar una propina al conductor mediante la app de uber",
-                footerP4: "Se recuerda que las propinas son VOLUNTARIAS en España"
+                footerImportante: "Aviso importante",
+                footerP1: "Esta guía ha sido creada de forma desinteresada con el único objetivo de compartir Sevilla desde la mirada de un sevillano y hacer más fácil y agradable la visita tanto a quienes nos visitan de fuera como a los propios vecinos de la ciudad.",
+                footerP2: "Todo el contenido refleja mi opinión personal y está elaborado con el máximo respeto, sin ánimo alguno de ofender a nadie.",
+                footerP3: "Si esta guía te ha resultado útil y deseas apoyar su mantenimiento, puedes dejar una propina de forma totalmente VOLUNTARIA al conductor a través de la aplicación de Uber.",
+                footerP5: "Muchas gracias y ¡que disfrutes mucho de la guía y de Sevilla!"
             },
             en: {
                 tituloWeb: "Seville By A Sevillian",
@@ -385,11 +348,11 @@
                 navRecomendaciones: "Recommendations",
                 tituloPrincipal: "Main Places of Interest in Seville",
                 textoIdioma: "Choose your language:",
-                footerImportante: "Important",
-                footerP1: "This page is designed exclusively to help and show Seville from the point of view of a Sevillian",
-                footerP2: "It is my humble opinion as a Sevillian and I do not intend to offend anyone in any way",
-                footerP3: "If you liked the content of this page you can leave a tip for the driver through the uber app",
-                footerP4: "Please remember that tips are VOLUNTARY in Spain"
+                footerImportante: "Important notice",
+                footerP1: "This guide has been created selflessly with the sole objective of sharing Seville from the perspective of a Sevillian and making the visit easier and more pleasant both for those who visit us from outside and for the residents of the city themselves.",
+                footerP2: "All content reflects my personal opinion and is prepared with the utmost respect, without any intention of offending anyone.",
+                footerP3: "If this guide has been useful to you and you wish to support its maintenance, you can leave a tip on a totally VOLUNTARY basis to the driver through the Uber application.",
+                footerP5: "Thank you very much and enjoy the guide and Seville!"
             },
             de: {
                 tituloWeb: "Sevilla Von Einem Sevillaner",
@@ -402,11 +365,11 @@
                 navRecomendaciones: "Empfehlungen",
                 tituloPrincipal: "Hauptsehenswürdigkeiten von Sevilla",
                 textoIdioma: "Wählen Sie Ihre Sprache:",
-                footerImportante: "Wichtig",
-                footerP1: "Diese Seite soll ausschließlich helfen und Sevilla aus der Sicht eines Sevillaners zeigen",
-                footerP2: "Es ist meine bescheidene Meinung als Sevillaner und ich möchte niemanden beleidigen",
-                footerP3: "Wenn Ihnen der Inhalt dieser Seite gefallen hat, können Sie dem Fahrer über die Uber-App ein Trinkgeld hinterlassen",
-                footerP4: "Bitte denken Sie daran, dass Trinkgelder in Spanien FREIWILLIG sind"
+                footerImportante: "Wichtiger Hinweis",
+                footerP1: "Dieser Leitfaden wurde selbstlos mit dem einzigen Ziel erstellt, Sevilla aus der Sicht eines Sevillaners zu teilen und den Besuch sowohl für auswärtige Besucher als auch für die eigenen Stadtbewohner einfacher und angenehmer zu gestalten.",
+                footerP2: "Der gesamte Inhalt spiegelt meine persönliche Meinung wider und ist mit größtem Respekt erstellt, ohne die Absicht, jemanden zu beleidigen.",
+                footerP3: "Wenn Ihnen dieser Leitfaden nützlich war und Sie seine Pflege unterstützen möchten, können Sie dem Fahrer über die Uber-App ein völlig FREIWILLIGES Trinkgeld hinterlassen.",
+                footerP5: "Vielen Dank und viel Spaß mit dem Leitfaden und Sevilla!"
             },
             fr: {
                 tituloWeb: "Séville Par Un Sévillan",
@@ -419,18 +382,16 @@
                 navRecomendaciones: "Recommandations",
                 tituloPrincipal: "Principaux lieux d'intérêt de Séville",
                 textoIdioma: "Choisissez votre langue :",
-                footerImportante: "Important",
-                footerP1: "Cette page est conçue exclusivement pour aider et montrer Séville du point de vue d'un Sévillan",
-                footerP2: "C'est mon humble opinion de Sévillan et je ne cherche en aucun cas à offenser qui que ce soit",
-                footerP3: "Si vous avez aimé le contenu de cette page, vous pouvez laisser un pourboire au chauffeur via l'application Uber",
-                footerP4: "Rappel : les pourboires sont VOLONTAIRES en Espagne"
+                footerImportante: "Avis important",
+                footerP1: "Ce guide a été créé de manière désintéressée dans le seul but de partager Séville du point de vue d'un Sévillan et de rendre la visite plus facile et plus agréable tant pour ceux qui nous viennent d'ailleurs que pour les habitants de la ville eux-mêmes.",
+                footerP2: "Tout le contenu reflète mon opinion personnelle et est élaboré avec le plus grand respect, sans aucune intention d'offenser qui que ce soit.",
+                footerP3: "Si ce guide vous a été utile et que vous souhaitez soutenir son entretien, vous pouvez laisser un pourboire de manière totalement VOLONTAIRE au chauffeur via l'application Uber.",
+                footerP5: "Merci beaucoup et profitez bien du guide et de Séville !"
             }
         };
 
         function cambiarIdioma(idioma) {
             const t = traducciones[idioma];
-
-            // Traducir textos fijos por ID
             document.getElementById('titulo-web').textContent = t.tituloWeb;
             document.getElementById('nav-inicio').textContent = t.navInicio;
             document.getElementById('nav-monumentos').textContent = t.navMonumentos;
@@ -441,29 +402,22 @@
             document.getElementById('nav-recomendaciones').textContent = t.navRecomendaciones;
             document.getElementById('titulo-principal').textContent = t.tituloPrincipal;
             document.getElementById('texto-idioma').textContent = t.textoIdioma;
-            
             document.getElementById('footer-importante').textContent = t.footerImportante;
             document.getElementById('footer-p1').textContent = t.footerP1;
             document.getElementById('footer-p2').textContent = t.footerP2;
             document.getElementById('footer-p3').textContent = t.footerP3;
-            document.getElementById('footer-p4').textContent = t.footerP4;
-
-            // Traducir elementos con atributos data- (monumentos, recomendaciones y direcciones)
+            document.getElementById('footer-p5').textContent = t.footerP5;
             document.querySelectorAll('[data-es]').forEach(el => {
                 const texto = el.getAttribute('data-' + idioma);
-                if (texto) {
-                    el.textContent = texto;
-                }
+                if (texto) el.textContent = texto;
             });
         }
 
-        // --- CERRAR MODAL AL HACER CLIC FUERA DE LA FOTO ---
         document.querySelectorAll('dialog.modal-foto').forEach(dlg => {
             dlg.addEventListener('click', e => {
                 if (e.target === dlg) dlg.close();
             });
         });
     </script>
-
 </body>
 </html>

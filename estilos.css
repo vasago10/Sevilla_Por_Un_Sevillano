@@ -350,4 +350,13 @@ figure.Recomendaciones figcaption a:hover {
         height: 100px;
         font-size: 2.5rem;
     }
+
+    /* Clase para direcciones en las fichas */
+.direccion {
+    display: block;
+    font-size: 0.85em;
+    color: #555;
+    margin-top: 4px;
+    font-style: italic;
+}
 }
