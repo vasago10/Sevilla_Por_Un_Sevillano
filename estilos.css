@@ -167,6 +167,12 @@ nav a:hover {
     margin-bottom: 10px;
 }
 
+/* Frase de la propina en negrita (todos los tamaños de pantalla) */
+#footer-p3 {
+    font-weight: bold;
+    color: black;
+}
+
 h1 {
     color: black;
     text-align: center;
@@ -352,11 +358,11 @@ figure.Recomendaciones figcaption a:hover {
     }
 
     /* Clase para direcciones en las fichas */
-.direccion {
-    display: block;
-    font-size: 0.85em;
-    color: #555;
-    margin-top: 4px;
-    font-style: italic;
-}
+    .direccion {
+        display: block;
+        font-size: 0.85em;
+        color: #555;
+        margin-top: 4px;
+        font-style: italic;
+    }
 }
